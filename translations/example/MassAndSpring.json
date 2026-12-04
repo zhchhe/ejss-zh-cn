@@ -1,0 +1,236 @@
+{
+  "sourceSha256": "4410dcb216ad24561a3fe1d61972224526449d362f93d5028b83b3589a189ad0",
+  "outputSha256": "7c174faa7bef61cbcf45b28950c7b67af7e45f43f3d512ced730f8a1b2bea908",
+  "edits": [
+    {
+      "offset": 311,
+      "length": 43,
+      "text": "<Title><![CDATA[弹簧振子]]></Title>\n"
+    },
+    {
+      "offset": 390,
+      "length": 86,
+      "text": "<Keywords><![CDATA[弹簧、胡克定律、简谐振动]]></Keywords>\n"
+    },
+    {
+      "offset": 572,
+      "length": 202,
+      "text": "<Abstract><![CDATA[演示质量为 m 的小球连接在轻质弹簧一端时沿水平方向的振动。]]></Abstract>\n"
+    },
+    {
+      "offset": 2012,
+      "length": 26,
+      "text": "<Name>简介</Name>\n"
+    },
+    {
+      "offset": 2140,
+      "length": 30,
+      "text": "  <Title>简介</Title>\n"
+    },
+    {
+      "offset": 3860,
+      "length": 29,
+      "text": "      弹簧振子\n"
+    },
+    {
+      "offset": 3949,
+      "length": 389,
+      "text": "            本仿真演示物体连接在弹簧一端时的运动。物体的质量为 <i>m</i>，弹簧的自然长度为 <i>l</i>，弹簧自身的质量可忽略。\n            物体只沿水平方向运动。取弹簧的固定端为坐标原点，沿弹簧方向建立 <i>x</i> 轴。\n"
+    },
+    {
+      "offset": 4392,
+      "length": 68,
+      "text": "          <img src=\"./MassAndSpring/MassAndSpring.gif\" alt=\"弹簧振子示意图\"/>\n"
+    },
+    {
+      "offset": 4507,
+      "length": 383,
+      "text": "      当物体偏离平衡位置 <i>dx</i> 时，弹簧施加的回复力遵循胡克定律：<i>F(dx) = −k dx</i>。\n      其中 <i>k</i> 是弹簧的劲度系数。将回复力代入牛顿第二定律，可得到以下二阶常微分方程：\n"
+    },
+    {
+      "offset": 4924,
+      "length": 70,
+      "text": "      <i>d<sup>2</sup>x / dt<sup>2</sup> = −(k/m)(x−l)</i>\n"
+    },
+    {
+      "offset": 5013,
+      "length": 189,
+      "text": "      这里 <i>x</i> 是弹簧自由端的水平坐标。仿真通过数值方法求解这个方程，并将结果显示出来。\n"
+    },
+    {
+      "offset": 5343,
+      "length": 24,
+      "text": "<Name>活动</Name>\n"
+    },
+    {
+      "offset": 5469,
+      "length": 28,
+      "text": "  <Title>活动</Title>\n"
+    },
+    {
+      "offset": 7187,
+      "length": 17,
+      "text": "      活动\n"
+    },
+    {
+      "offset": 7223,
+      "length": 969,
+      "text": "      <li>在给定的初始条件下，测量振动周期。</li>\n      <li>用鼠标把小球拖到新的位置，再测一次周期。你有什么发现？</li>\n      <li>保持劲度系数 <i>k</i> 不变，取几个不同的小球质量。在笔记本上画出测得的周期随质量变化的图像。</li>\n      <li>保持小球质量不变，改变弹簧的劲度系数 <i>k</i>，重复上一步的测量并绘图。</li>\n      <li>你能写出周期与质量 <i>m</i>、劲度系数 <i>k</i> 之间的关系式吗？</li>\n      <li>这个模型的总能量在理论上是否守恒？</li>\n      <li>如果仿真中总能量缓慢增加，你认为原因是什么？提示：可改用精度更高的求解器，例如龙格－库塔法，再比较结果。</li>\n"
+    },
+    {
+      "offset": 8632,
+      "length": 28,
+      "text": "<Name>动态变量</Name>\n"
+    },
+    {
+      "offset": 8719,
+      "length": 76,
+      "text": "<PageComment><![CDATA[描述运动的变量]]></PageComment>\n"
+    },
+    {
+      "offset": 8932,
+      "length": 88,
+      "text": "<Comment><![CDATA[弹簧末端的横坐标（区别于相对平衡位置的位移）]]></Comment>\n"
+    },
+    {
+      "offset": 9170,
+      "length": 84,
+      "text": "<Comment><![CDATA[弹簧末端速度的水平分量]]></Comment>\n"
+    },
+    {
+      "offset": 9403,
+      "length": 44,
+      "text": "<Comment><![CDATA[当前时刻]]></Comment>\n"
+    },
+    {
+      "offset": 9598,
+      "length": 69,
+      "text": "<Comment><![CDATA[每个演化步的时间步长]]></Comment>\n"
+    },
+    {
+      "offset": 9778,
+      "length": 23,
+      "text": "<Name>常量</Name>\n"
+    },
+    {
+      "offset": 9860,
+      "length": 96,
+      "text": "<PageComment><![CDATA[演化过程中保持不变的变量]]></PageComment>\n"
+    },
+    {
+      "offset": 10102,
+      "length": 69,
+      "text": "<Comment><![CDATA[是否显示图表]]></Comment>\n"
+    },
+    {
+      "offset": 10320,
+      "length": 69,
+      "text": "<Comment><![CDATA[弹簧末端的纵坐标]]></Comment>\n"
+    },
+    {
+      "offset": 10538,
+      "length": 61,
+      "text": "<Comment><![CDATA[弹簧末端小球的质量]]></Comment>\n"
+    },
+    {
+      "offset": 10748,
+      "length": 62,
+      "text": "<Comment><![CDATA[弹簧的劲度系数]]></Comment>\n"
+    },
+    {
+      "offset": 10959,
+      "length": 67,
+      "text": "<Comment><![CDATA[平衡位置时弹簧的长度]]></Comment>\n"
+    },
+    {
+      "offset": 11137,
+      "length": 30,
+      "text": "<Name>受约束变量</Name>\n"
+    },
+    {
+      "offset": 11226,
+      "length": 95,
+      "text": "<PageComment><![CDATA[这些变量在固定关系页面计算]]></PageComment>\n"
+    },
+    {
+      "offset": 11466,
+      "length": 60,
+      "text": "<Comment><![CDATA[系统的动能]]></Comment>\n"
+    },
+    {
+      "offset": 11689,
+      "length": 62,
+      "text": "<Comment><![CDATA[系统的弹性势能]]></Comment>\n"
+    },
+    {
+      "offset": 11902,
+      "length": 58,
+      "text": "<Comment><![CDATA[系统的总能量]]></Comment>\n"
+    },
+    {
+      "offset": 12174,
+      "length": 23,
+      "text": "<Name>运动方程</Name>\n"
+    },
+    {
+      "offset": 13384,
+      "length": 51,
+      "text": "<Comment><![CDATA[牛顿第二定律]]></Comment>\n"
+    },
+    {
+      "offset": 13583,
+      "length": 20,
+      "text": "<Name>能量</Name>\n"
+    },
+    {
+      "offset": 13662,
+      "length": 105,
+      "text": "<Comment><![CDATA[每个时间步和每次用户交互之后重新计算能量]]></Comment>\n"
+    },
+    {
+      "offset": 14164,
+      "length": 27,
+      "text": "<Name>HTML 视图页</Name>\n"
+    },
+    {
+      "offset": 14682,
+      "length": 63,
+      "text": "<Property name=\"Text\"><![CDATA[\"弹簧振子\"]]></Property>\n"
+    },
+    {
+      "offset": 15384,
+      "length": 83,
+      "text": "<Property name=\"BLMessage\"><![CDATA[\"时间=\"+_view._format(t,\"0.000\")]]></Property>\n"
+    },
+    {
+      "offset": 17255,
+      "length": 121,
+      "text": "<Property name=\"TitleY\"><![CDATA[\"位移（蓝）、速度（红）\"]]></Property>\n<Property name=\"TitleX\"><![CDATA[\"时间\"]]></Property>\n"
+    },
+    {
+      "offset": 17560,
+      "length": 82,
+      "text": "<Property name=\"Title\"><![CDATA[\"位移和速度随时间的变化\"]]></Property>\n"
+    },
+    {
+      "offset": 19223,
+      "length": 61,
+      "text": "<Property name=\"Tooltip\"><![CDATA[\"播放／暂停\"]]></Property>\n"
+    },
+    {
+      "offset": 19885,
+      "length": 0,
+      "text": "<Property name=\"Tooltip\"><![CDATA[\"单步运行\"]]></Property>\n"
+    },
+    {
+      "offset": 20202,
+      "length": 0,
+      "text": "<Property name=\"Tooltip\"><![CDATA[\"重置\"]]></Property>\n"
+    },
+    {
+      "offset": 21988,
+      "length": 57,
+      "text": "<Property name=\"Text\"><![CDATA[\"显示图表\"]]></Property>\n"
+    }
+  ]
+}
